@@ -34,8 +34,8 @@
     "util": "^0.12.5"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.16.0",
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "^10.17.0",
     "jest": "^30.5.2"
   }
 }
